@@ -99,10 +99,6 @@ The terminal UI truncates long bubble text with ellipses based on window width. 
 - A companion/buddy (use `/buddy` in Claude Code if you don't have one)
 - `python3` (ships with macOS, used by the patcher for safe string replacement)
 
-## Credits
-
-Original concept and Linux implementation by [@ejnewbury](https://github.com/ejnewbury). This fork replaces the screenshot + vision model OCR approach with a direct source patch.
-
 ## License
 
 MIT
