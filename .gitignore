@@ -1,0 +1,6 @@
+# Runtime state files (written by the cli.js patch and hook)
+buddy-says.txt
+buddy-says.work
+
+# macOS
+.DS_Store
